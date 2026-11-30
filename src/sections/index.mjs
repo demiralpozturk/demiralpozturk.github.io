@@ -1,2 +1,5 @@
 // Page sections in render order. Each section is `(L) => html`.
-export default [];
+import hero from './hero.mjs';
+import stats from './stats.mjs';
+
+export default [hero, stats];
