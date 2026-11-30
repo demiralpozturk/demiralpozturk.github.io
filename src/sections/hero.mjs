@@ -5,12 +5,12 @@ export default function hero(L) {
   const { t } = L;
   const layers = [
     [t('infra', 'altyapı'), 'Ubuntu · Nginx · PM2 · TLS'],
-    [t('data', 'veri'), 'PostgreSQL · SQL Server · MySQL'],
-    ['backend', 'NestJS · FastAPI · .NET · Node.js'],
+    [t('data', 'veri'), 'PostgreSQL · MSSQL · MySQL'],
+    ['backend', 'NestJS · FastAPI · .NET'],
     ['web', 'Next.js · React · PHP'],
     [t('desktop', 'masaüstü'), 'C# · Python/Qt'],
     [t('mobile', 'mobil'), 'Expo · iOS · Android'],
-    [t('bots', 'botlar'), 'Telegram · WhatsApp · e-mail'],
+    [t('bots', 'botlar'), 'Telegram · WhatsApp'],
   ];
   return html`<section class="hero" aria-labelledby="hero-title">
   <div class="wrap hero-grid">
