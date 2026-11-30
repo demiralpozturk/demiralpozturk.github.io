@@ -1,0 +1,24 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Build pages
+        run: node src/build.mjs
+      - name: Generated pages are committed
+        run: git diff --exit-code -- index.html tr/index.html 404.html
+      - name: Check links, anchors, headings and alt text
+        run: node src/check.mjs

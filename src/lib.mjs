@@ -98,7 +98,7 @@ export function header(L) {
   <div class="wrap header-inner">
     <a class="brand" href="${L.path}"><span class="brand-mark" aria-hidden="true">DÖ</span><span class="brand-name">Demiralp Öztürk</span></a>
     <nav class="site-nav" aria-label="${t('Sections', 'Bölümler')}">
-      <ul>${nav.map(([href, label]) => `<li><a href="${href}">${label}</a></li>`)}</ul>
+      <ul>${nav.map(([hash, label]) => `<li><a href="${L.path}${hash}">${label}</a></li>`)}</ul>
     </nav>
     <div class="header-actions">
       <div class="lang-switch" role="group" aria-label="${t('Language', 'Dil')}">${langLink('en', 'EN', 'English')}${langLink('tr', 'TR', 'Türkçe')}</div>

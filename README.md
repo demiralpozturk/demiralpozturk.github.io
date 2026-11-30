@@ -23,6 +23,8 @@ python -m http.server 8080   # then open http://localhost:8080/
 
 Edit files under `src/`, then rebuild. Do not edit the generated HTML by hand.
 
+`npm run check` verifies local links, anchors, headings and image alt text. CI runs the build, fails if the committed HTML is out of date, and runs the check.
+
 ## Credits
 
 Display font: [Space Grotesk](https://github.com/floriankarsten/space-grotesk), SIL Open Font License 1.1 (`assets/fonts/OFL.txt`).

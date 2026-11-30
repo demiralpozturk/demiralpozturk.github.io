@@ -4,7 +4,8 @@
   "description": "Personal portfolio of Demiralp Öztürk",
   "type": "module",
   "scripts": {
-    "build": "node src/build.mjs"
+    "build": "node src/build.mjs",
+    "check": "node src/check.mjs"
   },
   "engines": {
     "node": ">=18"

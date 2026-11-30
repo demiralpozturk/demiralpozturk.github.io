@@ -45,7 +45,7 @@
 .stack-rows li + li { border-top: 1px dashed var(--border); }
 .layer { color: var(--accent); }
 .layer::after { content: ':'; color: var(--muted); }
-.tech { color: var(--text); overflow-wrap: anywhere; }
+.tech { color: var(--text); overflow-wrap: break-word; }
 .state {
   display: inline-flex; align-items: center; gap: 6px; padding: 2px 9px; border-radius: 999px;
   background: var(--ok-soft); color: var(--ok); font-size: 0.74rem; font-weight: 600;
