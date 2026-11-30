@@ -1,0 +1,12 @@
+{
+  "name": "demiralpozturk.github.io",
+  "private": true,
+  "description": "Personal portfolio of Demiralp Öztürk",
+  "type": "module",
+  "scripts": {
+    "build": "node src/build.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
