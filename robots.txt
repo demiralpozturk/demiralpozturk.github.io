@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://demiralpozturk.github.io/sitemap.xml
