@@ -49,8 +49,8 @@ export default function projects(L) {
       name: 'Resmî Gazete Takip',
       kind: t('Open data · live site', 'Açık veri · canlı site'),
       body: t(
-        "Reads Turkey's Official Gazette every morning, tags every item by topic and publishes open JSON, RSS feeds (customs &amp; trade first) and a searchable live site.",
-        "Resmî Gazete'yi her sabah okur, her maddeyi konusuna göre etiketler; açık JSON, RSS akışları (önce gümrük ve dış ticaret) ve aranabilir bir canlı site olarak yayımlar."
+        "Reads Turkey’s Official Gazette every morning, tags every item by topic and publishes open JSON, RSS feeds (customs &amp; trade first) and a searchable live site.",
+        "Resmî Gazete’yi her sabah okur, her maddeyi konusuna göre etiketler; açık JSON, RSS akışları (önce gümrük ve dış ticaret) ve aranabilir bir canlı site olarak yayımlar."
       ),
       alt: t(
         'Resmî Gazete Takip website: latest issue summary, customs and foreign-trade highlights, search and category filters',
@@ -100,8 +100,8 @@ export default function projects(L) {
     {
       repo: 'e-fatura-ubl-tr',
       body: t(
-        "Python library and CLI to build Turkish e-Fatura / e-Arşiv invoices in UBL-TR 1.2 XML, validate them against GİB's official XSD and schematron rules, and render an HTML preview. Unofficial.",
-        "Türk e-Fatura / e-Arşiv faturalarını UBL-TR 1.2 XML olarak üreten, GİB'in resmî XSD ve schematron kurallarıyla doğrulayan ve HTML önizlemesini çıkaran Python kütüphanesi ve CLI. Gayriresmî."
+        "Python library and CLI to build Turkish e-Fatura / e-Arşiv invoices in UBL-TR 1.2 XML, validate them against GİB’s official XSD and schematron rules, and render an HTML preview. Unofficial.",
+        "Türk e-Fatura / e-Arşiv faturalarını UBL-TR 1.2 XML olarak üreten, GİB’in resmî XSD ve schematron kurallarıyla doğrulayan ve HTML önizlemesini çıkaran Python kütüphanesi ve CLI. Gayriresmî."
       ),
       snippet: 'efatura build | validate | preview',
       tags: ['Python', 'pydantic', 'lxml'],

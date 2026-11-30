@@ -1,4 +1,4 @@
-// "What I've built and run in production", grouped by area. Copy follows the GitHub profile README.
+// "What I’ve built and run in production", grouped by area. Copy follows the GitHub profile README.
 import { html, icon } from '../lib.mjs';
 
 export default function systems(L) {
@@ -127,9 +127,9 @@ export default function systems(L) {
   <div class="wrap">
     <header class="section-head">
       <p class="kicker">01 · ${t('In production', 'Canlıda')}</p>
-      <h2 id="systems-title">${t("What I've built and run in production", 'Kurduğum ve canlıda yönettiğim sistemler')}</h2>
+      <h2 id="systems-title">${t("What I’ve built and run in production", 'Kurduğum ve canlıda yönettiğim sistemler')}</h2>
       <p class="lead">${t(
-        "I don't hand off. I take a problem from a conversation in the hallway to a system in production that people depend on every day.",
+        "I don’t hand off. I take a problem from a conversation in the hallway to a system in production that people depend on every day.",
         'İşi yarıda devretmem. Bir problemi koridordaki bir sohbetten alır, insanların her gün güvendiği, canlıda çalışan bir sisteme dönüştürürüm.'
       )}</p>
     </header>
