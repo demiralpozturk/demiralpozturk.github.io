@@ -1,0 +1,35 @@
+/* Tech stack */
+.stack-grid { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 16px; }
+.stack-group { grid-column: span 2; padding: 22px; border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); }
+.stack-group:nth-child(n + 4) { grid-column: span 3; }
+@media (max-width: 960px) {
+  .stack-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .stack-group, .stack-group:nth-child(n + 4) { grid-column: span 1; }
+  .stack-group:last-child { grid-column: 1 / -1; }
+}
+@media (max-width: 600px) {
+  .stack-grid { grid-template-columns: minmax(0, 1fr); }
+}
+.stack-group h3 { display: flex; align-items: center; gap: 10px; margin-bottom: 16px; font-size: 1.05rem; letter-spacing: -0.01em; }
+.stack-group h3 .icon { color: var(--accent); width: 20px; height: 20px; }
+.stack-group .chips li { font-size: 0.84rem; color: var(--text); }
+
+/* Contact */
+.section.contact { padding-block: clamp(56px, 8vw, 104px); }
+.contact-card {
+  position: relative; overflow: hidden; isolation: isolate;
+  padding: clamp(32px, 6vw, 72px); border: 1px solid var(--border); border-radius: calc(var(--radius) + 8px);
+  background: var(--surface); text-align: center;
+}
+.contact-card::before {
+  content: ''; position: absolute; inset: 0; z-index: -1; pointer-events: none;
+  background: radial-gradient(60% 80% at 50% 0%, var(--glow-1), transparent 70%), radial-gradient(40% 60% at 85% 100%, var(--glow-2), transparent 70%);
+}
+.contact-card .kicker::after { content: ''; width: 28px; height: 1px; background: currentColor; }
+.contact-card h2 { margin: 18px auto 0; max-width: 16em; font-size: clamp(2rem, 4.6vw, 3.4rem); letter-spacing: -0.035em; }
+.contact-card .lead { margin-inline: auto; }
+.contact-cta { justify-content: center; margin-top: 32px; }
+.btn-lg { min-height: 52px; padding: 0 24px; font-size: 1rem; }
+@media (max-width: 480px) {
+  .contact-cta .btn { flex: 1 1 100%; }
+}
