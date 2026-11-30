@@ -6,7 +6,7 @@ export function headMeta(L) {
   const title = t('Demiralp Öztürk · Full-Stack Software Engineer', 'Demiralp Öztürk · Full-Stack Yazılım Mühendisi');
   const description = t(
     'Full-stack software engineer in İstanbul. The one-person engineering department behind CRMs, finance and approval systems, ERP integrations, bots, desktop, mobile and web systems running in production.',
-    "İstanbul'da full-stack yazılım mühendisi. Canlıda çalışan CRM, finans ve onay sistemleri, ERP entegrasyonları, botlar, masaüstü, mobil ve web sistemlerinin arkasındaki tek kişilik yazılım departmanı."
+    "İstanbul’da full-stack yazılım mühendisi. Canlıda çalışan CRM, finans ve onay sistemleri, ERP entegrasyonları, botlar, masaüstü, mobil ve web sistemlerinin arkasındaki tek kişilik yazılım departmanı."
   );
   const url = SITE + L.path;
   const image = `${SITE}/assets/og/og-${L.code}.jpg`;

@@ -26,7 +26,7 @@ export default function hero(L) {
       )}</p>
       <p class="hero-sub">${t(
         'Every system <strong>Aslan Group</strong>, a group of customs, logistics and foreign-trade companies, runs on: I designed, built, deployed and maintain it myself. Servers, databases, backends, web portals, desktop tools, the mobile app and the bots that tie them together.',
-        "Gümrük, lojistik ve dış ticaret alanında faaliyet gösteren <strong>Aslan Group</strong>'un üzerinde çalıştığı her sistemi ben tasarladım, yazdım, canlıya aldım ve yönetiyorum: sunucular, veritabanları, backend'ler, web portalları, masaüstü uygulamalar, mobil uygulama ve hepsini birbirine bağlayan botlar."
+        "Gümrük, lojistik ve dış ticaret alanında faaliyet gösteren <strong>Aslan Group</strong>’un üzerinde çalıştığı her sistemi ben tasarladım, yazdım, canlıya aldım ve yönetiyorum: sunucular, veritabanları, backend’ler, web portalları, masaüstü uygulamalar, mobil uygulama ve hepsini birbirine bağlayan botlar."
       )}</p>
       <div class="cta-row hero-cta">
         <a class="btn btn-primary" href="#projects">${t('See projects', 'Projeleri gör')}${icon('arrowDown')}</a>
